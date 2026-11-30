@@ -138,6 +138,42 @@
     "discord-rpc": {
       "name": "Discord RPC",
       "desc": "Active ou désactive le Discord RPC."
+    },
+    "note-splashes": {
+      "name": "Éclaboussures",
+      "desc": "Si activé, une éclaboussure apparaît quand vous touchez une note."
+    },
+    "splash-opacity": {
+      "name": "Opacité des Éclaboussures",
+      "desc": "Opacité des éclaboussures des notes."
+    },
+    "health-bar-opacity": {
+      "name": "Opacité de la Vie",
+      "desc": "Opacité de la barre de vie et des icônes."
+    },
+    "hide-hud": {
+      "name": "Cacher le HUD",
+      "desc": "Si activé, la barre de vie, les icônes et le score sont cachés pendant les chansons."
+    },
+    "score-zoom": {
+      "name": "Zoom du Score",
+      "desc": "Si activé, le score rebondit à chaque note touchée."
+    },
+    "disable-reset-key": {
+      "name": "Désactiver Reset",
+      "desc": "Si activé, la touche de reset ne fait rien pendant les chansons."
+    },
+    "low-quality": {
+      "name": "Basse Qualité",
+      "desc": "Si activé, les décors et les mods évitent les décorations lourdes pour aller plus vite."
+    },
+    "shaders": {
+      "name": "Shaders",
+      "desc": "Si désactivé, les mods ne peuvent pas utiliser de shaders. Utile sur les appareils faibles."
+    },
+    "antialiasing": {
+      "name": "Anticrénelage",
+      "desc": "Si désactivé, les sprites des mods ne sont pas lissés, ce qui est plus rapide."
     }
   },
   "pause": {

@@ -138,6 +138,42 @@
     "discord-rpc": {
       "name": "Discord RPC",
       "desc": "Toggles Discord RPC."
+    },
+    "note-splashes": {
+      "name": "Note Splashes",
+      "desc": "When enabled, a splash appears when you hit a note."
+    },
+    "splash-opacity": {
+      "name": "Splash Opacity",
+      "desc": "Opacity of the note splashes."
+    },
+    "health-bar-opacity": {
+      "name": "Health Bar Opacity",
+      "desc": "Opacity of the health bar and the icons."
+    },
+    "hide-hud": {
+      "name": "Hide HUD",
+      "desc": "When enabled, the health bar, the icons and the score are hidden during songs."
+    },
+    "score-zoom": {
+      "name": "Score Zoom",
+      "desc": "When enabled, the score bounces every time you hit a note."
+    },
+    "disable-reset-key": {
+      "name": "Disable Reset Key",
+      "desc": "When enabled, the reset key does nothing during songs."
+    },
+    "low-quality": {
+      "name": "Low Quality",
+      "desc": "When enabled, stages and mods skip heavy decorations to run faster."
+    },
+    "shaders": {
+      "name": "Shaders",
+      "desc": "When disabled, mods cannot use shaders. Helps on weak devices."
+    },
+    "antialiasing": {
+      "name": "Antialiasing",
+      "desc": "When disabled, sprites made by mods are not smoothed, which is faster."
     }
   },
   "pause": {

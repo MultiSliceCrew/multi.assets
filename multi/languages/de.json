@@ -138,6 +138,42 @@
     "discord-rpc": {
       "name": "Discord RPC",
       "desc": "Schaltet Discord RPC ein oder aus."
+    },
+    "note-splashes": {
+      "name": "Noten-Splashes",
+      "desc": "Wenn aktiviert, erscheint ein Splash, wenn du eine Note triffst."
+    },
+    "splash-opacity": {
+      "name": "Splash-Deckkraft",
+      "desc": "Deckkraft der Noten-Splashes."
+    },
+    "health-bar-opacity": {
+      "name": "Lebensleisten-Deckkraft",
+      "desc": "Deckkraft der Lebensleiste und der Icons."
+    },
+    "hide-hud": {
+      "name": "HUD ausblenden",
+      "desc": "Wenn aktiviert, werden Lebensleiste, Icons und Punkte während der Songs ausgeblendet."
+    },
+    "score-zoom": {
+      "name": "Punkte-Zoom",
+      "desc": "Wenn aktiviert, hüpfen die Punkte bei jeder getroffenen Note."
+    },
+    "disable-reset-key": {
+      "name": "Reset-Taste aus",
+      "desc": "Wenn aktiviert, macht die Reset-Taste während der Songs nichts."
+    },
+    "low-quality": {
+      "name": "Niedrige Qualität",
+      "desc": "Wenn aktiviert, lassen Stages und Mods aufwendige Dekorationen weg, damit es schneller läuft."
+    },
+    "shaders": {
+      "name": "Shader",
+      "desc": "Wenn deaktiviert, können Mods keine Shader benutzen. Hilft auf schwachen Geräten."
+    },
+    "antialiasing": {
+      "name": "Kantenglättung",
+      "desc": "Wenn deaktiviert, werden Sprites von Mods nicht geglättet, was schneller ist."
     }
   },
   "pause": {

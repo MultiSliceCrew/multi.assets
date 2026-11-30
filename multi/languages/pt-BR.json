@@ -138,6 +138,42 @@
     "discord-rpc": {
       "name": "Discord RPC",
       "desc": "Liga ou desliga o Discord RPC."
+    },
+    "note-splashes": {
+      "name": "Splashes das Notas",
+      "desc": "Quando ativado, aparece um splash quando você acerta uma nota."
+    },
+    "splash-opacity": {
+      "name": "Opacidade do Splash",
+      "desc": "Opacidade dos splashes das notas."
+    },
+    "health-bar-opacity": {
+      "name": "Opacidade da Vida",
+      "desc": "Opacidade da barra de vida e dos ícones."
+    },
+    "hide-hud": {
+      "name": "Esconder HUD",
+      "desc": "Quando ativado, a barra de vida, os ícones e a pontuação ficam escondidos nas músicas."
+    },
+    "score-zoom": {
+      "name": "Zoom da Pontuação",
+      "desc": "Quando ativado, a pontuação pula toda vez que você acerta uma nota."
+    },
+    "disable-reset-key": {
+      "name": "Desativar Reset",
+      "desc": "Quando ativado, a tecla de reset não faz nada durante as músicas."
+    },
+    "low-quality": {
+      "name": "Baixa Qualidade",
+      "desc": "Quando ativado, fases e mods deixam de lado decorações pesadas para rodar mais rápido."
+    },
+    "shaders": {
+      "name": "Shaders",
+      "desc": "Quando desativado, os mods não podem usar shaders. Ajuda em aparelhos fracos."
+    },
+    "antialiasing": {
+      "name": "Antialiasing",
+      "desc": "Quando desativado, os sprites dos mods não são suavizados, o que é mais rápido."
     }
   },
   "pause": {
