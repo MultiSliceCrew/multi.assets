@@ -1,0 +1,222 @@
+{
+  "$language": "ja",
+  "options": {
+    "mobile-options": "モバイル設定",
+    "note-colors": "ノーツの色",
+    "preferences": "環境設定",
+    "gameplay": "ゲームプレイ",
+    "visuals": "表示",
+    "mod-options": "MOD設定",
+    "controls": "操作設定",
+    "lag-adjustment": "遅延調整",
+    "restore-purchases": "購入を復元",
+    "open-mod-menu": "MODメニューを開く",
+    "save-data-options": "セーブデータ設定",
+    "clear-save-data": "セーブデータを消去",
+    "exit": "戻る"
+  },
+  "preferences": {
+    "value": {
+      "balanced": "バランス",
+      "high": "高",
+      "native": "ネイティブ",
+      "advanced": "詳細",
+      "simple": "シンプル",
+      "off": "オフ",
+      "on": "オン",
+      "adaptive": "自動",
+      "system": "システム"
+    },
+    "language": {
+      "name": "言語",
+      "desc": "メニューの言語を変更します。"
+    },
+    "naughtyness": {
+      "name": "過激な表現",
+      "desc": "オンにすると、汚い言葉などの過激な表現が表示されます。"
+    },
+    "downscroll": {
+      "name": "ダウンスクロール",
+      "desc": "オンにすると、ノーツが画面下のストラムラインに向かって下に流れます。"
+    },
+    "middlescroll": {
+      "name": "ミドルスクロール",
+      "desc": "オンにすると、自分のノーツが中央に表示され、相手のノーツは隠れます。"
+    },
+    "opponent-notes": {
+      "name": "相手のノーツ",
+      "desc": "オンにすると、相手のノーツとストラムラインが表示されます。"
+    },
+    "ghost-tapping": {
+      "name": "ゴーストタップ",
+      "desc": "オンにすると、ノーツがない時に方向キーを押してもミスになりません。"
+    },
+    "modcharts": {
+      "name": "モッドチャート",
+      "desc": "オンにすると、モッドチャートのある曲でノーツが動いたり変形したりします。"
+    },
+    "hitsound-volume": {
+      "name": "ヒット音の音量",
+      "desc": "ノーツを叩いた時に低遅延のヒット音を鳴らします。0%でオフになります。"
+    },
+    "music-volume": {
+      "name": "音楽の音量",
+      "desc": "曲とメニュー音楽の音量です。"
+    },
+    "vocals-volume": {
+      "name": "ボーカルの音量",
+      "desc": "曲の歌声の音量です。"
+    },
+    "sfx-volume": {
+      "name": "効果音の音量",
+      "desc": "メニューの音、ミス音、その他の効果音の音量です。"
+    },
+    "strumline-background": {
+      "name": "ストラムラインの背景",
+      "desc": "ストラムラインの後ろに半透明の背景を表示します。"
+    },
+    "resolution": {
+      "name": "解像度",
+      "desc": "低い解像度は動作とバッテリーを節約し、ネイティブは最高の画質になります。"
+    },
+    "flashing-lights": {
+      "name": "点滅効果",
+      "desc": "オフにすると、点滅する演出が弱まります。光過敏性てんかんの方におすすめです。"
+    },
+    "anti-crash": {
+      "name": "クラッシュ防止",
+      "desc": "オンにすると、ほとんどのエラーを受け止め、ゲームを閉じずにメニューへ戻ります。"
+    },
+    "camera-zooms": {
+      "name": "カメラズーム",
+      "desc": "オンにすると、曲の間カメラが弾みます。"
+    },
+    "subtitles": {
+      "name": "字幕",
+      "desc": "オンにすると、一部の曲やカットシーンで字幕が表示されます。"
+    },
+    "debug-display": {
+      "name": "デバッグ表示",
+      "desc": "オンにすると、FPSなどのデバッグ情報が表示されます。"
+    },
+    "debug-display-bg": {
+      "name": "デバッグ表示の背景",
+      "desc": "デバッグ表示の背景の不透明度を調整します。"
+    },
+    "pause-on-unfocus": {
+      "name": "フォーカスが外れたら一時停止",
+      "desc": "オンにすると、ウィンドウのフォーカスが外れた時に自動で一時停止します。"
+    },
+    "launch-in-fullscreen": {
+      "name": "フルスクリーンで起動",
+      "desc": "オンにすると、ゲームがフルスクリーンで起動します。"
+    },
+    "vsync": {
+      "name": "垂直同期",
+      "desc": "オンにすると、フレームレートをモニターのリフレッシュレートに合わせようとします。"
+    },
+    "unlocked-framerate": {
+      "name": "フレームレート無制限",
+      "desc": "オンにすると、フレームレートの上限がなくなります。\nFPSの上限を無視します。注意：動作が不安定になる場合があります！"
+    },
+    "fps": {
+      "name": "FPS",
+      "desc": "ゲームが目標とする最大フレームレートです。\nこの設定はフレームレート無制限と同時には使えません。"
+    },
+    "hide-mouse": {
+      "name": "マウスを隠す",
+      "desc": "オンにすると、スクリーンショットの撮影中はマウスが隠れます。"
+    },
+    "fancy-preview": {
+      "name": "きれいなプレビュー",
+      "desc": "オンにすると、スクリーンショットの撮影後にプレビューが表示されます。"
+    },
+    "preview-on-save": {
+      "name": "保存時にプレビュー",
+      "desc": "オンにすると、スクリーンショットが保存された後にだけプレビューが表示されます。"
+    },
+    "discord-rpc": {
+      "name": "Discord RPC",
+      "desc": "Discord RPCのオン・オフを切り替えます。"
+    },
+    "note-splashes": {
+      "name": "ノーツスプラッシュ",
+      "desc": "オンにすると、ノーツを叩いた時にスプラッシュが表示されます。"
+    },
+    "splash-opacity": {
+      "name": "スプラッシュの不透明度",
+      "desc": "ノーツスプラッシュの不透明度です。"
+    },
+    "health-bar-opacity": {
+      "name": "体力バーの不透明度",
+      "desc": "体力バーとアイコンの不透明度です。"
+    },
+    "hide-hud": {
+      "name": "HUDを隠す",
+      "desc": "オンにすると、曲の間、体力バー、アイコン、スコアが隠れます。"
+    },
+    "score-zoom": {
+      "name": "スコアズーム",
+      "desc": "オンにすると、ノーツを叩くたびにスコアが弾みます。"
+    },
+    "disable-reset-key": {
+      "name": "リセットキーを無効化",
+      "desc": "オンにすると、曲の間リセットキーを押しても何も起きません。"
+    },
+    "low-quality": {
+      "name": "低画質",
+      "desc": "オンにすると、ステージやMODの重い装飾を省いて軽く動作します。"
+    },
+    "shaders": {
+      "name": "シェーダー",
+      "desc": "オフにすると、MODはシェーダーを使えません。性能の低い端末で役立ちます。"
+    },
+    "antialiasing": {
+      "name": "アンチエイリアス",
+      "desc": "オフにすると、MODのスプライトが滑らかにならず、動作が速くなります。"
+    },
+    "bluetooth-controllers": {
+      "name": "Bluetoothコントローラー",
+      "desc": "オンにすると、近くで見つかったBluetoothコントローラーを接続するポップアップが表示されます。"
+    }
+  },
+  "pause": {
+    "resume": "再開",
+    "restart-song": "曲をやり直す",
+    "chart-editor": "チャートエディター",
+    "options": "設定",
+    "change-difficulty": "難易度を変更",
+    "exit-to-menu": "メニューに戻る",
+    "return-to-chart-editor": "チャートエディターに戻る",
+    "return-to-modchart-editor": "モッドチャートエディターに戻る",
+    "back": "戻る",
+    "skip-cutscene": "カットシーンをスキップ",
+    "restart-cutscene": "カットシーンをやり直す",
+    "skip-dialogue": "会話をスキップ",
+    "restart-dialogue": "会話をやり直す",
+    "easy": "イージー",
+    "normal": "ノーマル",
+    "hard": "ハード",
+    "erect": "エレクト",
+    "nightmare": "ナイトメア"
+  },
+  "hud": {
+    "score": "スコア：{score}",
+    "botplay": "ボットプレイ有効"
+  },
+  "story": {
+    "level-score": "レベルスコア：{score}"
+  },
+  "bluetooth": {
+    "found": "コントローラーが見つかりました",
+    "connected": "コントローラーが接続されました",
+    "disconnected": "コントローラーが切断されました",
+    "connecting": "接続中…",
+    "disconnecting": "切断中…",
+    "failed": "接続できませんでした",
+    "connect": "接続",
+    "disconnect": "切断",
+    "not-now": "後で",
+    "close": "閉じる"
+  }
+}

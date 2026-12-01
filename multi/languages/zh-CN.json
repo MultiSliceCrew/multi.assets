@@ -1,0 +1,222 @@
+{
+  "$language": "zh-CN",
+  "options": {
+    "mobile-options": "移动端设置",
+    "note-colors": "音符颜色",
+    "preferences": "偏好设置",
+    "gameplay": "游戏玩法",
+    "visuals": "画面",
+    "mod-options": "模组设置",
+    "controls": "按键设置",
+    "lag-adjustment": "延迟调整",
+    "restore-purchases": "恢复购买",
+    "open-mod-menu": "打开模组菜单",
+    "save-data-options": "存档设置",
+    "clear-save-data": "清除存档",
+    "exit": "返回"
+  },
+  "preferences": {
+    "value": {
+      "balanced": "均衡",
+      "high": "高",
+      "native": "原生",
+      "advanced": "高级",
+      "simple": "简单",
+      "off": "关",
+      "on": "开",
+      "adaptive": "自适应",
+      "system": "系统"
+    },
+    "language": {
+      "name": "语言",
+      "desc": "更改菜单的语言。"
+    },
+    "naughtyness": {
+      "name": "粗俗内容",
+      "desc": "开启后会显示粗口等粗俗内容。"
+    },
+    "downscroll": {
+      "name": "下落模式",
+      "desc": "开启后，音符会向下移动到屏幕底部的判定线。"
+    },
+    "middlescroll": {
+      "name": "居中模式",
+      "desc": "开启后，你的音符会居中显示，对手的音符会被隐藏。"
+    },
+    "opponent-notes": {
+      "name": "对手音符",
+      "desc": "开启后会显示对手的音符和判定线。"
+    },
+    "ghost-tapping": {
+      "name": "空按不扣分",
+      "desc": "开启后，没有音符时按方向键不算失误。"
+    },
+    "modcharts": {
+      "name": "特效谱面",
+      "desc": "开启后，带有特效谱面的歌曲会移动和变形音符。"
+    },
+    "hitsound-volume": {
+      "name": "击打音效音量",
+      "desc": "击中音符时播放低延迟的击打音效。0%为关闭。"
+    },
+    "music-volume": {
+      "name": "音乐音量",
+      "desc": "歌曲和菜单音乐的音量。"
+    },
+    "vocals-volume": {
+      "name": "人声音量",
+      "desc": "歌曲中演唱的音量。"
+    },
+    "sfx-volume": {
+      "name": "音效音量",
+      "desc": "菜单音效、失误音效和其他效果的音量。"
+    },
+    "strumline-background": {
+      "name": "判定线背景",
+      "desc": "在判定线后面显示半透明背景。"
+    },
+    "resolution": {
+      "name": "分辨率",
+      "desc": "较低的分辨率可以节省性能和电量，原生分辨率画面最好。"
+    },
+    "flashing-lights": {
+      "name": "闪烁效果",
+      "desc": "关闭后会减弱闪烁效果。适合光敏性癫痫患者。"
+    },
+    "anti-crash": {
+      "name": "防崩溃",
+      "desc": "开启后会拦截大部分错误，游戏会返回菜单而不是直接关闭。"
+    },
+    "camera-zooms": {
+      "name": "镜头缩放",
+      "desc": "开启后，歌曲中镜头会跟着节奏弹动。"
+    },
+    "subtitles": {
+      "name": "字幕",
+      "desc": "开启后，部分歌曲和过场动画会显示字幕。"
+    },
+    "debug-display": {
+      "name": "调试信息",
+      "desc": "开启后会显示FPS等调试数据。"
+    },
+    "debug-display-bg": {
+      "name": "调试信息背景",
+      "desc": "调整调试信息背景的不透明度。"
+    },
+    "pause-on-unfocus": {
+      "name": "失去焦点时暂停",
+      "desc": "开启后，游戏失去焦点时会自动暂停。"
+    },
+    "launch-in-fullscreen": {
+      "name": "全屏启动",
+      "desc": "开启后，游戏会以全屏模式启动。"
+    },
+    "vsync": {
+      "name": "垂直同步",
+      "desc": "开启后，游戏会尝试让帧率与显示器的刷新率一致。"
+    },
+    "unlocked-framerate": {
+      "name": "解锁帧率",
+      "desc": "开启后会解除帧率限制。\n忽略FPS上限。警告：可能导致不稳定！"
+    },
+    "fps": {
+      "name": "FPS",
+      "desc": "游戏的最高目标帧率。\n此设置不能与解锁帧率同时使用。"
+    },
+    "hide-mouse": {
+      "name": "隐藏鼠标",
+      "desc": "开启后，截图时会隐藏鼠标。"
+    },
+    "fancy-preview": {
+      "name": "精美预览",
+      "desc": "开启后，截图后会显示预览。"
+    },
+    "preview-on-save": {
+      "name": "保存时预览",
+      "desc": "开启后，只有在截图保存后才会显示预览。"
+    },
+    "discord-rpc": {
+      "name": "Discord RPC",
+      "desc": "开关Discord RPC。"
+    },
+    "note-splashes": {
+      "name": "音符特效",
+      "desc": "开启后，击中音符时会出现特效。"
+    },
+    "splash-opacity": {
+      "name": "特效不透明度",
+      "desc": "音符特效的不透明度。"
+    },
+    "health-bar-opacity": {
+      "name": "血条不透明度",
+      "desc": "血条和图标的不透明度。"
+    },
+    "hide-hud": {
+      "name": "隐藏HUD",
+      "desc": "开启后，歌曲中会隐藏血条、图标和分数。"
+    },
+    "score-zoom": {
+      "name": "分数缩放",
+      "desc": "开启后，每次击中音符时分数都会弹动。"
+    },
+    "disable-reset-key": {
+      "name": "禁用重置键",
+      "desc": "开启后，歌曲中按重置键不会有任何作用。"
+    },
+    "low-quality": {
+      "name": "低画质",
+      "desc": "开启后，舞台和模组会跳过复杂的装饰以运行得更快。"
+    },
+    "shaders": {
+      "name": "着色器",
+      "desc": "关闭后，模组无法使用着色器。对性能较弱的设备有帮助。"
+    },
+    "antialiasing": {
+      "name": "抗锯齿",
+      "desc": "关闭后，模组的精灵不会被平滑处理，运行更快。"
+    },
+    "bluetooth-controllers": {
+      "name": "蓝牙手柄",
+      "desc": "开启后，会弹出窗口让你连接附近发现的蓝牙手柄。"
+    }
+  },
+  "pause": {
+    "resume": "继续",
+    "restart-song": "重新开始",
+    "chart-editor": "谱面编辑器",
+    "options": "设置",
+    "change-difficulty": "更改难度",
+    "exit-to-menu": "返回菜单",
+    "return-to-chart-editor": "返回谱面编辑器",
+    "return-to-modchart-editor": "返回特效谱面编辑器",
+    "back": "返回",
+    "skip-cutscene": "跳过过场动画",
+    "restart-cutscene": "重播过场动画",
+    "skip-dialogue": "跳过对话",
+    "restart-dialogue": "重播对话",
+    "easy": "简单",
+    "normal": "普通",
+    "hard": "困难",
+    "erect": "Erect",
+    "nightmare": "噩梦"
+  },
+  "hud": {
+    "score": "分数：{score}",
+    "botplay": "已开启自动游玩"
+  },
+  "story": {
+    "level-score": "关卡分数：{score}"
+  },
+  "bluetooth": {
+    "found": "发现手柄",
+    "connected": "手柄已连接",
+    "disconnected": "手柄已断开",
+    "connecting": "正在连接…",
+    "disconnecting": "正在断开…",
+    "failed": "无法连接",
+    "connect": "连接",
+    "disconnect": "断开",
+    "not-now": "以后再说",
+    "close": "关闭"
+  }
+}
