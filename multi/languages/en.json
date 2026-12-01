@@ -174,6 +174,10 @@
     "antialiasing": {
       "name": "Antialiasing",
       "desc": "When disabled, sprites made by mods are not smoothed, which is faster."
+    },
+    "bluetooth-controllers": {
+      "name": "Bluetooth Controllers",
+      "desc": "When enabled, a popup lets you connect Bluetooth controllers found nearby."
     }
   },
   "pause": {
@@ -202,5 +206,17 @@
   },
   "story": {
     "level-score": "LEVEL SCORE: {score}"
+  },
+  "bluetooth": {
+    "found": "Controller found",
+    "connected": "Controller connected",
+    "disconnected": "Controller disconnected",
+    "connecting": "Connecting...",
+    "disconnecting": "Disconnecting...",
+    "failed": "Could not connect",
+    "connect": "Connect",
+    "disconnect": "Disconnect",
+    "not-now": "Not now",
+    "close": "Close"
   }
 }

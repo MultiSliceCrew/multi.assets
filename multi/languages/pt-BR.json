@@ -174,6 +174,10 @@
     "antialiasing": {
       "name": "Antialiasing",
       "desc": "Quando desativado, os sprites dos mods não são suavizados, o que é mais rápido."
+    },
+    "bluetooth-controllers": {
+      "name": "Controles Bluetooth",
+      "desc": "Quando ativado, um aviso deixa você conectar controles Bluetooth encontrados por perto."
     }
   },
   "pause": {
@@ -202,5 +206,17 @@
   },
   "story": {
     "level-score": "PONTOS DA FASE: {score}"
+  },
+  "bluetooth": {
+    "found": "Controle encontrado",
+    "connected": "Controle conectado",
+    "disconnected": "Controle desconectado",
+    "connecting": "Conectando...",
+    "disconnecting": "Desconectando...",
+    "failed": "Não foi possível conectar",
+    "connect": "Conectar",
+    "disconnect": "Desconectar",
+    "not-now": "Agora não",
+    "close": "Fechar"
   }
 }
