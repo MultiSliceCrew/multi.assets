@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "header": "MultiSlice Crew",
+      "body": [
+        { "line": "Breno - Owner / Programmer" },
+        { "line": "GitHub: github.com/brenocooler98" },
+        { "line": "FLA_Max - LuaSlice Stuff" },
+        { "line": "GitHub: github.com/Fla-man-Max" }
+      ]
+    },
+    {
       "header": "Friday Night Funkin'",
       "body": [
         { "line": "A video game created by" },
