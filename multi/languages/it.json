@@ -26,7 +26,14 @@
       "off": "Disattivo",
       "on": "Attivo",
       "adaptive": "Adattivo",
-      "system": "Sistema"
+      "system": "Sistema",
+      "funkay": "Funkay",
+      "throbber": "Cerchio",
+      "black": "Nera",
+      "none": "Nessuna",
+      "slower": "Più Lento",
+      "normal": "Normale",
+      "faster": "Più Veloce"
     },
     "language": {
       "name": "Lingua",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Controller Bluetooth",
       "desc": "Se attivo, un avviso permette di collegare i controller Bluetooth trovati nelle vicinanze."
+    },
+    "hold-covers": {
+      "name": "Bagliore Note Lunghe",
+      "desc": "Se attivo, un bagliore copre la freccia mentre tieni premuta una nota lunga."
+    },
+    "icon-bop": {
+      "name": "Rimbalzo Icone",
+      "desc": "Se attivo, le icone della vita rimbalzano a tempo."
+    },
+    "rating-popups": {
+      "name": "Valutazioni a Schermo",
+      "desc": "Se attivo, la valutazione e la combo appaiono ogni volta che colpisci una nota."
+    },
+    "loading-screen": {
+      "name": "Schermata di Caricamento",
+      "desc": "La schermata mostrata mentre canzoni e menu si caricano."
+    },
+    "stickers": {
+      "name": "Adesivi",
+      "desc": "La velocità della transizione con adesivi tra i menu."
     }
   },
   "pause": {

@@ -26,7 +26,14 @@
       "off": "Desligado",
       "on": "Ligado",
       "adaptive": "Adaptativo",
-      "system": "Sistema"
+      "system": "Sistema",
+      "funkay": "Funkay",
+      "throbber": "Círculo",
+      "black": "Preta",
+      "none": "Nenhuma",
+      "slower": "Mais Lento",
+      "normal": "Normal",
+      "faster": "Mais Rápido"
     },
     "language": {
       "name": "Idioma",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Controles Bluetooth",
       "desc": "Quando ativado, um aviso deixa você conectar controles Bluetooth encontrados por perto."
+    },
+    "hold-covers": {
+      "name": "Brilho das Notas Longas",
+      "desc": "Quando ativado, um brilho cobre a seta enquanto você segura uma nota longa."
+    },
+    "icon-bop": {
+      "name": "Pulo dos Ícones",
+      "desc": "Quando ativado, os ícones de vida pulam no ritmo da música."
+    },
+    "rating-popups": {
+      "name": "Avaliações na Tela",
+      "desc": "Quando ativado, a avaliação e o combo aparecem sempre que você acerta uma nota."
+    },
+    "loading-screen": {
+      "name": "Tela de Carregamento",
+      "desc": "A tela mostrada enquanto músicas e menus carregam."
+    },
+    "stickers": {
+      "name": "Adesivos",
+      "desc": "A velocidade da transição de adesivos entre os menus."
     }
   },
   "pause": {

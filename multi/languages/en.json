@@ -26,7 +26,14 @@
       "off": "Off",
       "on": "On",
       "adaptive": "Adaptive",
-      "system": "System"
+      "system": "System",
+      "funkay": "Funkay",
+      "throbber": "Throbber",
+      "black": "Black",
+      "none": "None",
+      "slower": "Slower",
+      "normal": "Normal",
+      "faster": "Faster"
     },
     "language": {
       "name": "Language",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Bluetooth Controllers",
       "desc": "When enabled, a popup lets you connect Bluetooth controllers found nearby."
+    },
+    "hold-covers": {
+      "name": "Hold Covers",
+      "desc": "When enabled, a glow covers the strum while you hold a long note."
+    },
+    "icon-bop": {
+      "name": "Icon Bop",
+      "desc": "When enabled, the health icons bounce to the beat."
+    },
+    "rating-popups": {
+      "name": "Rating Popups",
+      "desc": "When enabled, the rating and the combo appear every time you hit a note."
+    },
+    "loading-screen": {
+      "name": "Loading Screen",
+      "desc": "The screen shown while songs and menus load."
+    },
+    "stickers": {
+      "name": "Stickers",
+      "desc": "How fast the sticker transition plays between menus."
     }
   },
   "pause": {

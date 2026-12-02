@@ -26,7 +26,14 @@
       "off": "Désactivé",
       "on": "Activé",
       "adaptive": "Adaptatif",
-      "system": "Système"
+      "system": "Système",
+      "funkay": "Funkay",
+      "throbber": "Cercle",
+      "black": "Noir",
+      "none": "Aucun",
+      "slower": "Plus Lent",
+      "normal": "Normal",
+      "faster": "Plus Rapide"
     },
     "language": {
       "name": "Langue",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Manettes Bluetooth",
       "desc": "Si activé, une fenêtre permet de connecter les manettes Bluetooth trouvées à proximité."
+    },
+    "hold-covers": {
+      "name": "Lueur des Notes Longues",
+      "desc": "Si activé, une lueur couvre la flèche pendant que vous tenez une note longue."
+    },
+    "icon-bop": {
+      "name": "Rebond des Icônes",
+      "desc": "Si activé, les icônes de vie rebondissent au rythme."
+    },
+    "rating-popups": {
+      "name": "Notes à l’Écran",
+      "desc": "Si activé, la note et le combo apparaissent à chaque note réussie."
+    },
+    "loading-screen": {
+      "name": "Écran de Chargement",
+      "desc": "L’écran affiché pendant le chargement des chansons et des menus."
+    },
+    "stickers": {
+      "name": "Autocollants",
+      "desc": "La vitesse de la transition d’autocollants entre les menus."
     }
   },
   "pause": {

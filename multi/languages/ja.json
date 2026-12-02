@@ -26,7 +26,14 @@
       "off": "オフ",
       "on": "オン",
       "adaptive": "自動",
-      "system": "システム"
+      "system": "システム",
+      "funkay": "Funkay",
+      "throbber": "円",
+      "black": "黒",
+      "none": "なし",
+      "slower": "遅い",
+      "normal": "普通",
+      "faster": "速い"
     },
     "language": {
       "name": "言語",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Bluetoothコントローラー",
       "desc": "オンにすると、近くで見つかったBluetoothコントローラーを接続するポップアップが表示されます。"
+    },
+    "hold-covers": {
+      "name": "ロングノーツの光",
+      "desc": "オンにすると、ロングノーツを押している間、矢印が光ります。"
+    },
+    "icon-bop": {
+      "name": "アイコンの弾み",
+      "desc": "オンにすると、体力アイコンがビートに合わせて弾みます。"
+    },
+    "rating-popups": {
+      "name": "判定表示",
+      "desc": "オンにすると、ノーツを叩くたびに判定とコンボが表示されます。"
+    },
+    "loading-screen": {
+      "name": "ロード画面",
+      "desc": "曲やメニューの読み込み中に表示される画面です。"
+    },
+    "stickers": {
+      "name": "ステッカー",
+      "desc": "メニュー間のステッカー演出の速さです。"
     }
   },
   "pause": {

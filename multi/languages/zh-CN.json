@@ -26,7 +26,14 @@
       "off": "关",
       "on": "开",
       "adaptive": "自适应",
-      "system": "系统"
+      "system": "系统",
+      "funkay": "Funkay",
+      "throbber": "圆圈",
+      "black": "黑屏",
+      "none": "无",
+      "slower": "较慢",
+      "normal": "正常",
+      "faster": "较快"
     },
     "language": {
       "name": "语言",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "蓝牙手柄",
       "desc": "开启后，会弹出窗口让你连接附近发现的蓝牙手柄。"
+    },
+    "hold-covers": {
+      "name": "长按光效",
+      "desc": "开启后，按住长音符时箭头会发光。"
+    },
+    "icon-bop": {
+      "name": "图标跳动",
+      "desc": "开启后，血条图标会随节拍跳动。"
+    },
+    "rating-popups": {
+      "name": "评级显示",
+      "desc": "开启后，每次击中音符都会显示评级和连击。"
+    },
+    "loading-screen": {
+      "name": "加载画面",
+      "desc": "歌曲和菜单加载时显示的画面。"
+    },
+    "stickers": {
+      "name": "贴纸",
+      "desc": "菜单之间贴纸过渡的速度。"
     }
   },
   "pause": {

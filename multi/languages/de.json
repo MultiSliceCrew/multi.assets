@@ -26,7 +26,14 @@
       "off": "Aus",
       "on": "An",
       "adaptive": "Adaptiv",
-      "system": "System"
+      "system": "System",
+      "funkay": "Funkay",
+      "throbber": "Kreis",
+      "black": "Schwarz",
+      "none": "Keiner",
+      "slower": "Langsamer",
+      "normal": "Normal",
+      "faster": "Schneller"
     },
     "language": {
       "name": "Sprache",
@@ -183,6 +190,26 @@
     "bluetooth-controllers": {
       "name": "Bluetooth-Controller",
       "desc": "Wenn aktiviert, kannst du gefundene Bluetooth-Controller in der Nähe über ein Fenster verbinden."
+    },
+    "hold-covers": {
+      "name": "Haltenoten-Leuchten",
+      "desc": "Wenn aktiviert, leuchtet der Pfeil, während du eine lange Note hältst."
+    },
+    "icon-bop": {
+      "name": "Icon-Hüpfen",
+      "desc": "Wenn aktiviert, hüpfen die Lebens-Icons im Takt."
+    },
+    "rating-popups": {
+      "name": "Bewertungsanzeigen",
+      "desc": "Wenn aktiviert, erscheinen Bewertung und Combo bei jeder getroffenen Note."
+    },
+    "loading-screen": {
+      "name": "Ladebildschirm",
+      "desc": "Der Bildschirm, der beim Laden von Songs und Menüs angezeigt wird."
+    },
+    "stickers": {
+      "name": "Sticker",
+      "desc": "Wie schnell der Sticker-Übergang zwischen Menüs abläuft."
     }
   },
   "pause": {
