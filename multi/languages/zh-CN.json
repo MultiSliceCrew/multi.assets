@@ -6,6 +6,7 @@
     "preferences": "偏好设置",
     "gameplay": "游戏玩法",
     "visuals": "画面",
+    "graphics": "图形",
     "mod-options": "模组设置",
     "controls": "按键设置",
     "lag-adjustment": "延迟调整",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "全屏启动",
       "desc": "开启后，游戏会以全屏模式启动。"
+    },
+    "fps-boost": {
+      "name": "FPS 加速",
+      "desc": "开启后游戏运行更快：舞台使用低画质，模组跳过着色器和平滑，内存清理频率降低。"
     },
     "vsync": {
       "name": "垂直同步",

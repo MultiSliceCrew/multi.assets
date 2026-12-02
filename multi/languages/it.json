@@ -6,6 +6,7 @@
     "preferences": "PREFERENZE",
     "gameplay": "GAMEPLAY",
     "visuals": "GRAFICA",
+    "graphics": "OPZIONI GRAFICHE",
     "mod-options": "OPZIONI DELLE MOD",
     "controls": "COMANDI",
     "lag-adjustment": "REGOLAZIONE RITARDO",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "Avvia a Schermo Intero",
       "desc": "Se attivo, il gioco si avvia a schermo intero."
+    },
+    "fps-boost": {
+      "name": "FPS Boost",
+      "desc": "Se attivo, il gioco è più veloce: gli stage usano la qualità bassa, le mod saltano shader e smussatura e la memoria viene pulita meno spesso."
     },
     "vsync": {
       "name": "VSync",

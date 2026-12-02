@@ -6,6 +6,7 @@
     "preferences": "PREFERÊNCIAS",
     "gameplay": "JOGABILIDADE",
     "visuals": "VISUAL",
+    "graphics": "GRÁFICOS",
     "mod-options": "OPÇÕES DE MODS",
     "controls": "CONTROLES",
     "lag-adjustment": "AJUSTE DE ATRASO",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "Abrir em Tela Cheia",
       "desc": "Quando ativado, o jogo abre direto em tela cheia."
+    },
+    "fps-boost": {
+      "name": "FPS Boost",
+      "desc": "Quando ativado, o jogo roda mais rápido: os cenários usam qualidade baixa, os mods pulam shaders e suavização e a memória é limpa com menos frequência."
     },
     "vsync": {
       "name": "VSync",

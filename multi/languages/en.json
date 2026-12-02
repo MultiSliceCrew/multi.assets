@@ -6,6 +6,7 @@
     "preferences": "PREFERENCES",
     "gameplay": "GAMEPLAY",
     "visuals": "VISUALS",
+    "graphics": "GRAPHICS",
     "mod-options": "MOD OPTIONS",
     "controls": "CONTROLS",
     "lag-adjustment": "LAG ADJUSTMENT",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "Launch in Fullscreen",
       "desc": "When enabled, the game automatically starts up in fullscreen mode."
+    },
+    "fps-boost": {
+      "name": "FPS Boost",
+      "desc": "When enabled, the game runs faster: stages use low quality, mods skip shaders and smoothing, and memory is cleaned less often."
     },
     "vsync": {
       "name": "VSync",

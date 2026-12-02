@@ -6,6 +6,7 @@
     "preferences": "環境設定",
     "gameplay": "ゲームプレイ",
     "visuals": "表示",
+    "graphics": "グラフィック",
     "mod-options": "MOD設定",
     "controls": "操作設定",
     "lag-adjustment": "遅延調整",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "フルスクリーンで起動",
       "desc": "オンにすると、ゲームがフルスクリーンで起動します。"
+    },
+    "fps-boost": {
+      "name": "FPSブースト",
+      "desc": "オンにすると動作が速くなります。ステージは低画質になり、MODのシェーダーとスムージングが無効になり、メモリの整理回数が減ります。"
     },
     "vsync": {
       "name": "垂直同期",

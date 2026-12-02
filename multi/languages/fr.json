@@ -6,6 +6,7 @@
     "preferences": "PRÉFÉRENCES",
     "gameplay": "GAMEPLAY",
     "visuals": "VISUELS",
+    "graphics": "GRAPHISMES",
     "mod-options": "OPTIONS DES MODS",
     "controls": "COMMANDES",
     "lag-adjustment": "RÉGLAGE DU DÉCALAGE",
@@ -110,6 +111,10 @@
     "launch-in-fullscreen": {
       "name": "Lancer en Plein Écran",
       "desc": "Si activé, le jeu démarre en plein écran."
+    },
+    "fps-boost": {
+      "name": "FPS Boost",
+      "desc": "Si activé, le jeu tourne plus vite : les décors passent en basse qualité, les mods ignorent les shaders et le lissage, et la mémoire est nettoyée moins souvent."
     },
     "vsync": {
       "name": "VSync",
