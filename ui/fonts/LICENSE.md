@@ -189,6 +189,10 @@ E-MAIL address:____________________________________
 You will receive fonts which you order by Email after registration. These fonts
 will be generated for you by specify your name in font information.
 
+## Noto Sans (NotoSans-Bold.ttf, NotoSansArabic-Bold.ttf)
+
+A Latin and Cyrillic subset of Noto Sans Bold and Noto Sans Arabic Bold by Google, used for Russian and Arabic text. Licensed under the SIL Open Font License, Version 1.1, the same license as the Noto Sans CJK fonts below.
+
 ## Noto Sans CJK (NotoSansJP-Bold.otf, NotoSansSC-Bold.otf)
 
 Subsets of Noto Sans CJK JP Bold and Noto Sans CJK SC Bold by Adobe and Google, used for Japanese and Chinese text.
