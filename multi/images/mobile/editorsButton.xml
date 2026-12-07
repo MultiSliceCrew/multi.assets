@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="editorsButton.png">
+	<SubTexture name="editorsPress0000" x="0" y="0" width="310" height="279" frameX="-2" frameY="-29" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="editorsPress0001" x="310" y="0" width="312" height="276" frameX="-4" frameY="-30" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="editorsPress0002" x="622" y="0" width="308" height="270" frameX="-7" frameY="-33" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="editorsPress0003" x="0" y="279" width="308" height="271" frameX="-7" frameY="-33" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="editorsPress0004" x="308" y="279" width="308" height="271" frameX="-7" frameY="-33" frameWidth="320" frameHeight="320"/>
+	<SubTexture name="editorsPress0005" x="308" y="279" width="308" height="271" frameX="-7" frameY="-33" frameWidth="320" frameHeight="320"/>
+</TextureAtlas>
