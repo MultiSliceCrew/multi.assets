@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "Pontos: {score}",
-    "botplay": "Bot Play Ativado"
+    "botplay": "Bot Play Ativado",
+    "scoreLine": "Quebras de Combo: {breaks}    •     Pontos: {score}"
   },
   "story": {
     "level-score": "PONTOS DA FASE: {score}"

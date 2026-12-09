@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "スコア：{score}",
-    "botplay": "ボットプレイ有効"
+    "botplay": "ボットプレイ有効",
+    "scoreLine": "コンボブレイク: {breaks}    •     スコア：{score}"
   },
   "story": {
     "level-score": "レベルスコア：{score}"

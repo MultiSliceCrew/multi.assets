@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "Score: {score}",
-    "botplay": "Bot Play Enabled"
+    "botplay": "Bot Play Enabled",
+    "scoreLine": "Combo Breaks: {breaks}    •     Score: {score}"
   },
   "story": {
     "level-score": "LEVEL SCORE: {score}"

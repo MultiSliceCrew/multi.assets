@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "Счёт: {score}",
-    "botplay": "Бот включён"
+    "botplay": "Бот включён",
+    "scoreLine": "Сбросы комбо: {breaks}    •     Счёт: {score}"
   },
   "story": {
     "level-score": "СЧЁТ УРОВНЯ: {score}"

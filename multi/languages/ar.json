@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "النتيجة: {score}",
-    "botplay": "اللعب الآلي مفعل"
+    "botplay": "اللعب الآلي مفعل",
+    "scoreLine": "كسر الكومبو: {breaks}    •     النتيجة: {score}"
   },
   "story": {
     "level-score": "نتيجة المستوى: {score}"

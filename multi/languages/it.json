@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "Punteggio: {score}",
-    "botplay": "Bot Play attivo"
+    "botplay": "Bot Play attivo",
+    "scoreLine": "Combo Interrotte: {breaks}    •     Punteggio: {score}"
   },
   "story": {
     "level-score": "PUNTEGGIO LIVELLO: {score}"

@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "Puntos: {score}",
-    "botplay": "Bot Play Activado"
+    "botplay": "Bot Play Activado",
+    "scoreLine": "Combos Rotos: {breaks}    •     Puntos: {score}"
   },
   "story": {
     "level-score": "PUNTOS DEL NIVEL: {score}"

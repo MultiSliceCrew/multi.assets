@@ -234,7 +234,8 @@
   },
   "hud": {
     "score": "分数：{score}",
-    "botplay": "已开启自动游玩"
+    "botplay": "已开启自动游玩",
+    "scoreLine": "连击中断: {breaks}    •     分数：{score}"
   },
   "story": {
     "level-score": "关卡分数：{score}"
