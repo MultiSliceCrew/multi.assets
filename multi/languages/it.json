@@ -171,6 +171,10 @@
       "name": "Zoom del Punteggio",
       "desc": "Se attivo, il punteggio rimbalza ogni volta che colpisci una nota."
     },
+    "legacy-hud": {
+      "name": "HUD classico",
+      "desc": "Se attivo, il testo del punteggio torna al vecchio stile a destra e mostra solo il punteggio."
+    },
     "disable-reset-key": {
       "name": "Disattiva Reset",
       "desc": "Se attivo, il tasto di reset non fa nulla durante le canzoni."

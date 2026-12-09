@@ -171,6 +171,10 @@
       "name": "Punkte-Zoom",
       "desc": "Wenn aktiviert, hüpfen die Punkte bei jeder getroffenen Note."
     },
+    "legacy-hud": {
+      "name": "Klassisches HUD",
+      "desc": "Wenn aktiviert, kehrt der Punktetext zum alten Stil rechts zurück und zeigt nur die Punkte."
+    },
     "disable-reset-key": {
       "name": "Reset-Taste aus",
       "desc": "Wenn aktiviert, macht die Reset-Taste während der Songs nichts."

@@ -171,6 +171,10 @@
       "name": "Zoom da Pontuação",
       "desc": "Quando ativado, a pontuação pula toda vez que você acerta uma nota."
     },
+    "legacy-hud": {
+      "name": "HUD Legado",
+      "desc": "Quando ativado, o texto da pontuação volta ao estilo antigo à direita, mostrando só a pontuação."
+    },
     "disable-reset-key": {
       "name": "Desativar Reset",
       "desc": "Quando ativado, a tecla de reset não faz nada durante as músicas."

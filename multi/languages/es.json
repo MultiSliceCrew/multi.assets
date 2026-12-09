@@ -171,6 +171,10 @@
       "name": "Zoom de la Puntuación",
       "desc": "Cuando está activado, la puntuación rebota cada vez que aciertas una nota."
     },
+    "legacy-hud": {
+      "name": "HUD Clásico",
+      "desc": "Si está activado, el texto de puntuación vuelve al estilo antiguo a la derecha, mostrando solo la puntuación."
+    },
     "disable-reset-key": {
       "name": "Desactivar Reinicio",
       "desc": "Cuando está activado, la tecla de reinicio no hace nada en las canciones."

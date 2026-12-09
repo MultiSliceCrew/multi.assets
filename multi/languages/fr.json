@@ -171,6 +171,10 @@
       "name": "Zoom du Score",
       "desc": "Si activé, le score rebondit à chaque note touchée."
     },
+    "legacy-hud": {
+      "name": "HUD classique",
+      "desc": "Si activé, le texte du score revient à l'ancien style à droite et n'affiche que le score."
+    },
     "disable-reset-key": {
       "name": "Désactiver Reset",
       "desc": "Si activé, la touche de reset ne fait rien pendant les chansons."
