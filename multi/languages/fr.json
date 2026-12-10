@@ -37,7 +37,7 @@
     },
     "language": {
       "name": "Langue",
-      "desc": "Change la langue des menus."
+      "desc": "Change la langue des menus. Système suit la langue de ton appareil."
     },
     "naughtyness": {
       "name": "Contenu Adulte",

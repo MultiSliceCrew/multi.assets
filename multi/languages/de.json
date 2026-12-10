@@ -37,7 +37,7 @@
     },
     "language": {
       "name": "Sprache",
-      "desc": "Ändert die Sprache der Menüs."
+      "desc": "Ändert die Sprache der Menüs. System folgt der Sprache deines Geräts."
     },
     "naughtyness": {
       "name": "Derbe Inhalte",

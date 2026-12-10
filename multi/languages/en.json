@@ -37,7 +37,7 @@
     },
     "language": {
       "name": "Language",
-      "desc": "Changes the language of the menus."
+      "desc": "Changes the language of the menus. System follows the language of your device."
     },
     "naughtyness": {
       "name": "Naughtyness",

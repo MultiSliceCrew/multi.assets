@@ -37,7 +37,7 @@
     },
     "language": {
       "name": "Dil",
-      "desc": "Menülerin dilini değiştirir."
+      "desc": "Menülerin dilini değiştirir. Sistem, cihazının dilini kullanır."
     },
     "naughtyness": {
       "name": "Yaramazlık",

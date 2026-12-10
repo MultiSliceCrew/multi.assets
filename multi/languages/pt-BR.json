@@ -37,7 +37,7 @@
     },
     "language": {
       "name": "Idioma",
-      "desc": "Muda o idioma dos menus."
+      "desc": "Muda o idioma dos menus. Sistema segue o idioma do seu aparelho."
     },
     "naughtyness": {
       "name": "Conteúdo Adulto",
