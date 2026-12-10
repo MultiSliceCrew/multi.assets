@@ -1,0 +1,259 @@
+{
+  "$language": "tr",
+  "options": {
+    "mobile-options": "MOBİL SEÇENEKLER",
+    "note-colors": "NOTA RENKLERİ",
+    "preferences": "TERCİHLER",
+    "gameplay": "OYNANIŞ",
+    "visuals": "GÖRSELLER",
+    "graphics": "GRAFİKLER",
+    "mod-options": "MOD SEÇENEKLERİ",
+    "controls": "KONTROLLER",
+    "lag-adjustment": "GECİKME AYARI",
+    "restore-purchases": "SATIN ALIMLARI GERİ YÜKLE",
+    "open-mod-menu": "MOD MENÜSÜNÜ AÇ",
+    "save-data-options": "KAYIT VERİSİ SEÇENEKLERİ",
+    "clear-save-data": "KAYIT VERİSİNİ SİL",
+    "exit": "ÇIKIŞ"
+  },
+  "preferences": {
+    "value": {
+      "balanced": "Dengeli",
+      "high": "Yüksek",
+      "native": "Yerel",
+      "advanced": "Gelişmiş",
+      "simple": "Basit",
+      "off": "Kapalı",
+      "on": "Açık",
+      "adaptive": "Uyarlanabilir",
+      "system": "Sistem",
+      "funkay": "Funkay",
+      "throbber": "Dönen Simge",
+      "black": "Siyah",
+      "none": "Yok",
+      "slower": "Daha Yavaş",
+      "normal": "Normal",
+      "faster": "Daha Hızlı"
+    },
+    "language": {
+      "name": "Dil",
+      "desc": "Menülerin dilini değiştirir."
+    },
+    "naughtyness": {
+      "name": "Yaramazlık",
+      "desc": "Açıkken küfür gibi müstehcen içerikler gösterilir."
+    },
+    "downscroll": {
+      "name": "Aşağı Kaydırma",
+      "desc": "Açıkken notalar ekranın altındaki nota çizgisine doğru aşağı iner."
+    },
+    "middlescroll": {
+      "name": "Orta Kaydırma",
+      "desc": "Açıkken senin notaların ekranın ortasında olur ve rakibin notaları gizlenir."
+    },
+    "opponent-notes": {
+      "name": "Rakip Notaları",
+      "desc": "Açıkken rakibin notaları ve nota çizgisi gösterilir."
+    },
+    "ghost-tapping": {
+      "name": "Hayalet Basma",
+      "desc": "Açıkken vurulacak nota yokken bir yöne basmak ıska sayılmaz."
+    },
+    "modcharts": {
+      "name": "Modchartlar",
+      "desc": "Açıkken modchartı olan şarkılar notaları hareket ettirir ve dönüştürür."
+    },
+    "hitsound-volume": {
+      "name": "Vuruş Sesi",
+      "desc": "Bir notaya vurduğunda düşük gecikmeli bir ses çalar. %0 kapatır."
+    },
+    "music-volume": {
+      "name": "Müzik Sesi",
+      "desc": "Şarkıların ve menü müziğinin ses seviyesi."
+    },
+    "vocals-volume": {
+      "name": "Vokal Sesi",
+      "desc": "Şarkılardaki şarkı söyleme sesinin seviyesi."
+    },
+    "sfx-volume": {
+      "name": "Efekt Sesi",
+      "desc": "Menü sesleri, ıskalar ve diğer efektlerin ses seviyesi."
+    },
+    "strumline-background": {
+      "name": "Nota Çizgisi Arka Planı",
+      "desc": "Nota çizgisinin arkasında yarı saydam bir arka plan gösterir."
+    },
+    "resolution": {
+      "name": "Çözünürlük",
+      "desc": "Düşük çözünürlükler performans ve pil kazandırır, Yerel en iyi görüntüyü verir."
+    },
+    "flashing-lights": {
+      "name": "Yanıp Sönen Işıklar",
+      "desc": "Kapalıyken yanıp sönme efektleri azaltılır. Işığa duyarlı epilepsisi olanlar için faydalıdır."
+    },
+    "anti-crash": {
+      "name": "Çökme Önleyici",
+      "desc": "Açıkken çoğu hata yakalanır ve oyun kapanmak yerine menüye döner."
+    },
+    "camera-zooms": {
+      "name": "Kamera Yakınlaştırmaları",
+      "desc": "Açıkken kamera şarkılar sırasında zıplar."
+    },
+    "subtitles": {
+      "name": "Altyazılar",
+      "desc": "Açıkken bazı şarkılarda ve ara sahnelerde altyazılar görünür."
+    },
+    "debug-display": {
+      "name": "Hata Ayıklama Ekranı",
+      "desc": "Açıkken FPS ve diğer hata ayıklama bilgileri gösterilir."
+    },
+    "debug-display-bg": {
+      "name": "Hata Ayıklama Arka Planı",
+      "desc": "Hata ayıklama ekranının arka plan opaklığını ayarlar."
+    },
+    "pause-on-unfocus": {
+      "name": "Odak Kaybında Duraklat",
+      "desc": "Açıkken oyun odağı kaybettiğinde otomatik olarak duraklar."
+    },
+    "launch-in-fullscreen": {
+      "name": "Tam Ekranda Başlat",
+      "desc": "Açıkken oyun otomatik olarak tam ekran modunda başlar."
+    },
+    "fps-boost": {
+      "name": "FPS Artırma",
+      "desc": "Açıkken oyun daha hızlı çalışır: sahneler düşük kalitede olur, modlar gölgelendiricileri ve yumuşatmayı atlar, bellek daha seyrek temizlenir."
+    },
+    "vsync": {
+      "name": "VSync",
+      "desc": "Açıkken oyun kare hızını monitörünün yenileme hızına eşitlemeye çalışır."
+    },
+    "unlocked-framerate": {
+      "name": "Sınırsız Kare Hızı",
+      "desc": "Açıkken kare hızı sınırı kaldırılır.\nFPS sınırını yok sayar. Uyarı: Kararsızlığa neden olabilir!"
+    },
+    "fps": {
+      "name": "FPS",
+      "desc": "Oyunun hedeflediği en yüksek kare hızı.\nBu ayar Sınırsız Kare Hızı ile birlikte kullanılamaz."
+    },
+    "hide-mouse": {
+      "name": "Fareyi Gizle",
+      "desc": "Açıkken ekran görüntüsü alınırken fare gizlenir."
+    },
+    "fancy-preview": {
+      "name": "Şık Önizleme",
+      "desc": "Açıkken ekran görüntüsü aldıktan sonra bir önizleme gösterilir."
+    },
+    "preview-on-save": {
+      "name": "Kaydedince Önizle",
+      "desc": "Açıkken önizleme yalnızca ekran görüntüsü kaydedildikten sonra gösterilir."
+    },
+    "discord-rpc": {
+      "name": "Discord RPC",
+      "desc": "Discord RPC'yi açar veya kapatır."
+    },
+    "note-splashes": {
+      "name": "Nota Sıçramaları",
+      "desc": "Açıkken bir notaya vurduğunda bir sıçrama efekti görünür."
+    },
+    "splash-opacity": {
+      "name": "Sıçrama Opaklığı",
+      "desc": "Nota sıçramalarının opaklığı."
+    },
+    "health-bar-opacity": {
+      "name": "Can Barı Opaklığı",
+      "desc": "Can barının ve simgelerin opaklığı."
+    },
+    "hide-hud": {
+      "name": "HUD'u Gizle",
+      "desc": "Açıkken şarkılar sırasında can barı, simgeler ve skor gizlenir."
+    },
+    "score-zoom": {
+      "name": "Skor Yakınlaştırma",
+      "desc": "Açıkken her notaya vurduğunda skor zıplar."
+    },
+    "legacy-hud": {
+      "name": "Eski HUD",
+      "desc": "Açıkken skor yazısı sağdaki eski stile döner ve yalnızca skoru gösterir."
+    },
+    "disable-reset-key": {
+      "name": "Sıfırlama Tuşunu Kapat",
+      "desc": "Açıkken sıfırlama tuşu şarkılar sırasında hiçbir şey yapmaz."
+    },
+    "low-quality": {
+      "name": "Düşük Kalite",
+      "desc": "Açıkken sahneler ve modlar daha hızlı çalışmak için ağır süslemeleri atlar."
+    },
+    "shaders": {
+      "name": "Gölgelendiriciler",
+      "desc": "Kapalıyken modlar gölgelendirici kullanamaz. Zayıf cihazlarda yardımcı olur."
+    },
+    "antialiasing": {
+      "name": "Kenar Yumuşatma",
+      "desc": "Kapalıyken modların spriteları yumuşatılmaz, bu daha hızlıdır."
+    },
+    "bluetooth-controllers": {
+      "name": "Bluetooth Kontrolcüler",
+      "desc": "Açıkken yakında bulunan Bluetooth kontrolcüleri bağlamanı sağlayan bir pencere çıkar."
+    },
+    "hold-covers": {
+      "name": "Basılı Tutma Parıltısı",
+      "desc": "Açıkken uzun bir notayı basılı tutarken nota çizgisini bir parıltı kaplar."
+    },
+    "icon-bop": {
+      "name": "Simge Zıplaması",
+      "desc": "Açıkken can simgeleri ritme göre zıplar."
+    },
+    "rating-popups": {
+      "name": "Derece Göstergeleri",
+      "desc": "Açıkken her notaya vurduğunda derece ve kombo görünür."
+    },
+    "loading-screen": {
+      "name": "Yükleme Ekranı",
+      "desc": "Şarkılar ve menüler yüklenirken gösterilen ekran."
+    },
+    "stickers": {
+      "name": "Çıkartmalar",
+      "desc": "Menüler arasındaki çıkartma geçişinin ne kadar hızlı oynatılacağı."
+    }
+  },
+  "pause": {
+    "resume": "Devam Et",
+    "restart-song": "Şarkıyı Yeniden Başlat",
+    "chart-editor": "Chart Düzenleyici",
+    "options": "Seçenekler",
+    "change-difficulty": "Zorluğu Değiştir",
+    "exit-to-menu": "Menüye Dön",
+    "return-to-chart-editor": "Chart Düzenleyiciye Dön",
+    "return-to-modchart-editor": "Modchart Düzenleyiciye Dön",
+    "back": "Geri",
+    "skip-cutscene": "Ara Sahneyi Geç",
+    "restart-cutscene": "Ara Sahneyi Yeniden Başlat",
+    "skip-dialogue": "Diyaloğu Geç",
+    "restart-dialogue": "Diyaloğu Yeniden Başlat",
+    "easy": "Kolay",
+    "normal": "Normal",
+    "hard": "Zor",
+    "erect": "Erect",
+    "nightmare": "Kâbus"
+  },
+  "hud": {
+    "score": "Skor: {score}",
+    "botplay": "Bot Oyun Açık",
+    "scoreLine": "Kombo Kırılmaları: {breaks}    •     Skor: {score}"
+  },
+  "story": {
+    "level-score": "SEVİYE SKORU: {score}"
+  },
+  "bluetooth": {
+    "found": "Kontrolcü bulundu",
+    "connected": "Kontrolcü bağlandı",
+    "disconnected": "Kontrolcü bağlantısı kesildi",
+    "connecting": "Bağlanıyor...",
+    "disconnecting": "Bağlantı kesiliyor...",
+    "failed": "Bağlanılamadı",
+    "connect": "Bağlan",
+    "disconnect": "Bağlantıyı Kes",
+    "not-now": "Şimdi Değil",
+    "close": "Kapat"
+  }
+}
