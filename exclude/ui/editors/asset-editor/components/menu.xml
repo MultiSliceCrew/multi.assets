@@ -49,6 +49,33 @@
     <menu-checkbox width="100%" id="menubarItemIgnoreScrollFactors" text="Ignore Scroll Factors" />
     <menu-separator />
     <menu-checkbox width="100%" id="menubarItemShowGameCamera" text="Show Game Camera" tooltip="Show what the game's camera sees, and drag it around. It snaps to the characters unless Alt is held. Scroll factors are drawn from where it is." />
+    <menu-separator />
+    <menu-checkbox width="100%" id="menubarItemGalaxyBackground" text="Galaxy Background" tooltip="Draw the MultiSlice galaxy behind the stage instead of the checkerboard." />
+    <menu-checkbox width="100%" id="menubarItem3DPanel" text="3D Panel" tooltip="Edit the 3D depth and rotation of props, and the stage's 3D models." />
+  </menu>
+
+  <menu text="Tools" width="232px;">
+    <menu-checkbox width="100%" id="menubarItemSnapToGrid" text="Snap to Grid" shortcutText="'" tooltip="Dragged props and characters snap to the grid. Hold Alt to move freely." />
+    <menu-checkbox width="100%" id="menubarItemShowGrid" text="Show Grid" shortcutText="Ctrl+'" />
+    <menu id="menubarMenuGridSize" text="Grid Size" />
+    <menu-item id="menubarItemSnapSelection" text="Snap Prop to Grid" />
+    <menu-separator />
+    <menu text="Align Prop">
+      <menu-item id="menubarItemAlignLeft" text="Left" />
+      <menu-item id="menubarItemAlignCenter" text="Center" />
+      <menu-item id="menubarItemAlignRight" text="Right" />
+      <menu-separator />
+      <menu-item id="menubarItemAlignTop" text="Top" />
+      <menu-item id="menubarItemAlignMiddle" text="Middle" />
+      <menu-item id="menubarItemAlignBottom" text="Bottom" />
+    </menu>
+    <menu text="Arrange Prop" width="232px;">
+      <menu-item id="menubarItemBringToFront" text="Bring to Front" shortcutText="Ctrl+Shift+]" />
+      <menu-item id="menubarItemBringForward" text="Bring Forward" shortcutText="Ctrl+]" />
+      <menu-item id="menubarItemSendBackward" text="Send Backward" shortcutText="Ctrl+[" />
+      <menu-item id="menubarItemSendToBack" text="Send to Back" shortcutText="Ctrl+Shift+[" />
+    </menu>
+    <menu-item id="menubarItemDuplicateProp" text="Duplicate Prop" shortcutText="Ctrl+D" />
   </menu>
 
   <menu text="Help">
