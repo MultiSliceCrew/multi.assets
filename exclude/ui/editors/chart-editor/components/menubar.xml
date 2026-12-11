@@ -61,6 +61,8 @@
       <menu-item id="menuBarItemNoteSnapDecrease" text="Decrease Note Snap Precision" shortcutText="Left Arrow" />
       <menu-item id="menuBarItemNoteSnapIncrease" text="Increase Note Snap Precision" shortcutText="Right Arrow" />
     </menu>
+    <menu-separator />
+    <menu-item id="menubarItemAcceptAllComments" text="Accept all Comments" tooltip="Accept all suggested changes in this difficulty." disabled="true" />
   </menu>
   <menu text="View">
     <menu-item id="menubarItemCommandPalette" text="Open Command Palette" shortcutText="Ctrl+P" />
@@ -101,8 +103,8 @@
   </menu>
   <menu text="Window">
     <vbox width="100%">
-    <menu-checkbox width="100%" id="menubarItemToggleToolboxDifficulty" text="Difficulty" />
     <menu-checkbox width="100%" id="menubarItemToggleToolboxMetadata" text="Metadata" />
+    <menu-checkbox width="100%" id="menubarItemToggleToolboxDifficulty" text="Difficulty" />
     <menu-checkbox width="100%" id="menubarItemToggleToolboxTiming" text="Timing" />
     <menu-checkbox width="100%" id="menubarItemToggleToolboxNoteData" text="Notes" />
     <menu-checkbox width="100%" id="menubarItemToggleToolboxEventData" text="Events" />
