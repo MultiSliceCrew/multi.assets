@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menubar id="menubar" width="100%" paddingLeft="256">
+<menubar id="menubar" width="100%" height="34" paddingLeft="256" styleName="chartMenubar">
   <style>
     .menu {
     // The width of the individual menu items
@@ -113,7 +113,7 @@
     </vbox>
   </menu>
   <menu text="Help">
-    <menu-item id="menubarItemWelcomeDialog" text="Welcome Dialog" shortcutText="Ctrl+N" />
+    <menu-item id="menubarItemWelcomeDialog" text="Welcome Dialog" />
     <menu-item id="menubarItemUserGuide" text="User Guide" shortcutText="F1" />
     <menu-item id="menubarItemGoToBackupsFolder" text="Go to Backups Folder" />
     <menu-item id="menubarItemAbout" text="About..." />

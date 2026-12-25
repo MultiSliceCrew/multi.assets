@@ -2,34 +2,58 @@
 <!--
 	This component imitates the playback controls like on a music player.
 -->
-<box id="playbar" width="100%" height="48" styleName="playbar">
-	<hbox>
-		<label horizontalAlign="left" id="playbarSongPos" text="0:32" styleName="playbarDuration" />
+<box id="playbar" width="100%" height="48" styleName="playbar chartPlaybar">
+	<hbox verticalAlign="center" styleName="playbarGroup">
+		<label id="playbarSongPos" verticalAlign="center" text="0:32" styleName="playbarDuration" />
 		<rule direction="vertical" height="80%" />
-		<label horizontalAlign="left" verticalAlign="center" id="playbarBeatNum" text="Beat: 0" styleName="playbarTimeStatus" tooltip="The current position in the song in beats and fractions of a measure." />
+		<vbox styleName="playbarStat" tooltip="The current position in the song in beats and fractions of a measure.">
+			<label text="BEAT" styleName="playbarCaption" />
+			<label id="playbarBeatNum" text="0" styleName="playbarTimeStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label horizontalAlign="left" verticalAlign="center" id="playbarStepNum" text="Step: 0" styleName="playbarTimeStatus" tooltip="The current position in the song in steps." />
+		<vbox styleName="playbarStat" tooltip="The current position in the song in steps.">
+			<label text="STEP" styleName="playbarCaption" />
+			<label id="playbarStepNum" text="0" styleName="playbarTimeStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label horizontalAlign="left" verticalAlign="center" id="playbarSelectedNotes" text="Selected: 0" styleName="playbarTimeStatus" tooltip="The current number of selected notes and events." />
+		<vbox styleName="playbarStat" tooltip="The current number of selected notes and events.">
+			<label text="SELECTED" styleName="playbarCaption" />
+			<label id="playbarSelectedNotes" text="0" styleName="playbarTimeStatus" />
+		</vbox>
 	</hbox>
-	<hbox id="playbarControls" horizontalAlign="center">
-		<button allowFocus="false" styleName="playbarButton" tooltip="Skip to Start" id="playbarStart" text="|<" />
-		<button allowFocus="false" styleName="playbarButton" tooltip="Skip Back" id="playbarBack" text="<<" />
-		<button allowFocus="false" styleName="playbarButton" tooltip="Play/Pause" id="playbarPlay" text=">" />
-		<button allowFocus="false" styleName="playbarButton" tooltip="Skip Forward" id="playbarForward" text=">>" />
-		<button allowFocus="false" styleName="playbarButton" tooltip="Skip to End" id="playbarEnd" text=">|" />
+	<hbox id="playbarControls" horizontalAlign="center" verticalAlign="center">
+		<button allowFocus="false" styleName="playbarButton" tooltip="Skip to Start" id="playbarStart" />
+		<button allowFocus="false" styleName="playbarButton" tooltip="Skip Back" id="playbarBack" />
+		<button allowFocus="false" styleName="playbarButton playbarMain" tooltip="Play/Pause (Space)" id="playbarPlay" />
+		<button allowFocus="false" styleName="playbarButton" tooltip="Skip Forward" id="playbarForward" />
+		<button allowFocus="false" styleName="playbarButton" tooltip="Skip to End" id="playbarEnd" />
 	</hbox>
-	<hbox horizontalAlign="right">
-		<label id="playbarDifficulty" verticalAlign="center" text="NORMAL" styleName="playbarStatus" tooltip="Left Click/Ctrl+Left Arrow to Decrease Difficulty\nRight Click/Ctrl+Right Arrow to Increase Difficulty\nCtrl+Click to open Difficulty Window" />
+	<hbox horizontalAlign="right" verticalAlign="center" styleName="playbarGroup">
+		<vbox styleName="playbarStat" tooltip="Left Click/Ctrl+Left Arrow to Decrease Difficulty\nRight Click/Ctrl+Right Arrow to Increase Difficulty\nCtrl+Click to open the Difficulty panel">
+			<label text="DIFFICULTY" styleName="playbarCaption" />
+			<label id="playbarDifficulty" text="Normal" styleName="playbarStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label id="playbarBPM" verticalAlign="center" text="BPM: 120" styleName="playbarStatus" tooltip="Left Click to Increase BPM\nRight Click to Decrease BPM\nCtrl+Click to open Metadata Window" />
+		<vbox styleName="playbarStat" tooltip="Left Click to Increase BPM\nRight Click to Decrease BPM\nCtrl+Click to open the Song panel">
+			<label text="BPM" styleName="playbarCaption" />
+			<label id="playbarBPM" text="120" styleName="playbarStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label id="playbarNoteSnap" verticalAlign="center" text="1/4" styleName="playbarStatus" tooltip="Note Snap Level\nLeft Click to Increase\nRight Click to Decrease\nShift+Click to set to default snapping (1/16)" />
+		<vbox styleName="playbarStat" tooltip="Note Snap Level\nLeft Click to Increase\nRight Click to Decrease\nShift+Click to set to default snapping (1/16)">
+			<label text="SNAP" styleName="playbarCaption" />
+			<label id="playbarNoteSnap" text="1/4" styleName="playbarStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label id="playbarZoom" verticalAlign="center" text="1x" styleName="playbarStatus" tooltip="Grid Zoom\nLeft Click or Ctrl+Scroll Up to Zoom In\nRight Click or Ctrl+Scroll Down to Zoom Out\nShift+Click to reset" />
+		<vbox styleName="playbarStat" tooltip="Grid Zoom\nLeft Click or Ctrl+Scroll Up to Zoom In\nRight Click or Ctrl+Scroll Down to Zoom Out\nShift+Click to reset">
+			<label text="ZOOM" styleName="playbarCaption" />
+			<label id="playbarZoom" text="1x" styleName="playbarStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label id="playbarSpeed" verticalAlign="center" text="Speed: 1x" styleName="playbarStatus" tooltip="Playback Speed\nLeft Click or Shift+Right Arrow to Speed Up\nRight Click or Shift+Left Arrow to Slow Down\nShift+Click to reset" />
+		<vbox styleName="playbarStat" tooltip="Playback Speed\nLeft Click or Shift+Right Arrow to Speed Up\nRight Click or Shift+Left Arrow to Slow Down\nShift+Click to reset">
+			<label text="SPEED" styleName="playbarCaption" />
+			<label id="playbarSpeed" text="1x" styleName="playbarStatus" />
+		</vbox>
 		<rule direction="vertical" height="80%" />
-		<label id="playbarSongRemaining" text="-1:00" styleName="playbarDuration" />
+		<label id="playbarSongRemaining" verticalAlign="center" text="-1:00" styleName="playbarDuration" />
 	</hbox>
 </box>

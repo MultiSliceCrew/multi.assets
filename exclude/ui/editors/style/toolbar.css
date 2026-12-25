@@ -1,0 +1,128 @@
+.toolbar {
+  background-color: #262B36;
+  border: none;
+  border-bottom: 1px solid #12151C;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  padding-left: 6px;
+  padding-right: 6px;
+  spacing: 2px;
+}
+.chartMenubar {
+  background-color: #1A1E27;
+  padding-top: 4px;
+  padding-bottom: 4px;
+  border: none;
+  filter: none;
+}
+.chartMenubar .menubar-button, .chartMenubar .menubar-button-no-children {
+  background-color: #1A1E27;
+  color: #D5DBEA;
+}
+.chartMenubar .menubar-button:hover, .chartMenubar .menubar-button-no-children:hover {
+  background-color: #3A455C;
+  color: #FFFFFF;
+}
+.chartPlaybar {
+  background-color: #1A1E27;
+}
+.toolbarButton {
+  padding: 4px;
+  spacing: 5px;
+  background: none;
+  background-color: #262B36;
+  background-opacity: 0;
+  border: none;
+  border-radius: 6px;
+  font-family: 'Inconsolata';
+  font-size: 13px;
+  font-bold: true;
+  color: #E8ECF6;
+  filter: none;
+}
+.toolbarButton:hover {
+  background-color: #3A455C;
+  background-opacity: 1;
+  color: #FFFFFF;
+}
+.toolbarButton:down {
+  background-color: #2C5F8A;
+  background-opacity: 1;
+}
+.toolbarButton:disabled {
+  background-opacity: 0;
+  opacity: 0.35;
+}
+.toolbarOn {
+  background-color: #2C5F8A;
+  background-opacity: 1;
+}
+.toolbarStep {
+  padding: 2px;
+}
+.toolbarValue {
+  background-color: #1A1E27;
+  background-opacity: 1;
+}
+.dock {
+  background-color: #20242E;
+  border: none;
+  spacing: 0px;
+  padding: 0px;
+}
+.dockHeader {
+  background-color: #1A1E27;
+  spacing: 0px;
+  padding: 0px;
+}
+.dockTab {
+  background: none;
+  background-color: #1A1E27;
+  background-opacity: 1;
+  border: none;
+  border-bottom: 2px solid #1A1E27;
+  border-radius: 0px;
+  padding: 9px 4px;
+  spacing: 5px;
+  font-family: 'Inconsolata';
+  font-size: 12px;
+  font-bold: true;
+  color: #9AA4BC;
+  filter: none;
+}
+.dockTab:hover {
+  background-color: #2A303D;
+  color: #FFFFFF;
+}
+.dockTabOpen {
+  background-color: #20242E;
+  border-bottom: 2px solid #5CC8FF;
+  color: #FFFFFF;
+}
+.dialog.docked {
+  border: none;
+  border-radius: 0px;
+  filter: none;
+  padding: 0px;
+  background-color: #20242E;
+}
+.docked .dialog-content {
+  background-color: #20242E;
+  padding: 6px;
+}
+.docked .scrollview {
+  background-color: #20242E;
+  border: none;
+}
+.docked .scrollview .scrollview-contents {
+  padding: 2px;
+}
+.chartMenubar .menuitem {
+  background-color: #1A1E27;
+  color: #D5DBEA;
+  border: none;
+}
+.chartMenubar .menuitem:hover {
+  background-color: #3A455C;
+  color: #FFFFFF;
+}

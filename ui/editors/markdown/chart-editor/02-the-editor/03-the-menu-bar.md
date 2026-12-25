@@ -36,7 +36,9 @@ Play your chart in-game. See [Playtesting](/chart-editor/09-audio-and-playtestin
 
 # Window
 
-Open or close each window: **Metadata**, **Difficulty**, **Timing**, **Notes**, **Events**, **Player Preview** and **Opponent Preview**.
+Open or close each window: **Metadata**, **Difficulty**, **Timing**, **Notes**, **Events**, **Player Preview**, **Opponent Preview** and **Girlfriend Preview**.
+
+Turn off **Docked Panels** to use the tools as windows that you can move anywhere. See [Toolbar and Panels](05-toolbar-and-panels.md).
 
 # Help
 

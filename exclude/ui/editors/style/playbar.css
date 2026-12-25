@@ -110,28 +110,46 @@
   border-radius: 2px;
 }
 .playbarDuration {
-  font-size: 24px;
+  font-size: 22px;
   font-bold: true;
 }
+.playbarGroup {
+  spacing: 8px;
+}
+.playbarStat {
+  spacing: 0px;
+  padding: 0px;
+}
+.playbarCaption {
+  font-size: 10px;
+  font-bold: true;
+  color: #8993AB;
+}
 .playbarDifficulty {
-  font-size: 18px;
+  font-size: 15px;
   font-bold: true;
 }
 .playbarTimeStatus {
-  font-size: 18px;
+  font-size: 15px;
   font-bold: true;
 }
 .playbarStatus {
-  font-size: 18px;
+  font-size: 15px;
   font-bold: true;
   pointer-events: true;
 }
 .playbarStatus:hover {
-  background-color: #CCCCCC;
+  color: #5CC8FF;
 }
 .playbarButton {
   font-size: 16px;
   font-family: 'Inconsolata';
   font-bold: true;
-  width: 56px;
+  width: 46px;
+  height: 32px;
+  padding: 7px;
+  border-radius: 6px;
+}
+.playbarMain {
+  width: 60px;
 }
