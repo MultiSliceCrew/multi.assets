@@ -32,11 +32,11 @@ class DarnellSong extends Song
     switch (type)
     {
       case "SOUND":
-        results.push(NewPaths.sound('gameplay/characters/pico-playable/gun-prep'));
-        results.push(NewPaths.sound('gameplay/characters/pico-playable/shot-1'));
-        results.push(NewPaths.sound('gameplay/characters/pico-playable/shot-2'));
-        results.push(NewPaths.sound('gameplay/characters/pico-playable/shot-3'));
-        results.push(NewPaths.sound('gameplay/characters/pico-playable/shot-4'));
+        results.push(NewPaths.sound('gameplay/characters/pico-playable/sounds/gun-prep'));
+        results.push(NewPaths.sound('gameplay/characters/pico-playable/sounds/shot-1'));
+        results.push(NewPaths.sound('gameplay/characters/pico-playable/sounds/shot-2'));
+        results.push(NewPaths.sound('gameplay/characters/pico-playable/sounds/shot-3'));
+        results.push(NewPaths.sound('gameplay/characters/pico-playable/sounds/shot-4'));
         results.push(NewPaths.sound('gameplay/songs/2hot/sounds/darnell-lighter'));
         results.push(NewPaths.sound('gameplay/songs/2hot/sounds/kick-can-forward'));
         results.push(NewPaths.sound('gameplay/songs/2hot/sounds/kick-can-up'));
