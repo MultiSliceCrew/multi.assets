@@ -18,9 +18,9 @@ class TankmanBloodyCharacter extends MultiAnimateAtlasCharacter
     super('tankman-bloody');
   }
 
-  function queryAssets(type:AssetType):Array<AssetPath>
+  public static function queryAssets(type:String, id:String, params:Dynamic):Array<AssetPath>
   {
-    var results:Array<AssetPath> = super.queryAssets(type);
+    var results:Array<AssetPath> = MultiAnimateAtlasCharacter.queryAssets(type, id, params);
 
     switch (type)
     {
