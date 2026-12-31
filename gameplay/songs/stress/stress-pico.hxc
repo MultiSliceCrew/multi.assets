@@ -38,7 +38,7 @@ class StressPicoMixSong extends Song
     switch (type)
     {
       case "IMAGE":
-        results.push(NewPaths.animateAtlas("gameplay/songs/stress/pico/tankman-ending").image());
+        results = results.concat(NewPaths.animateAtlas("gameplay/songs/stress/pico/tankman-ending").image());
         results.push(Paths.image('gameplay/stages/tankmanBattlefield/tankman-killed'));
       case "XML":
         results.push(Paths.xml('gameplay/stages/tankmanBattlefield/tankman-killed'));
