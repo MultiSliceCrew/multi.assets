@@ -4,6 +4,18 @@
     .menu {
       width: 160px;
     }
+    #menubarMenuEdit {
+      width: 240px;
+    }
+    #menubarMenuView {
+      width: 232px;
+    }
+    #menubarMenuTools {
+      width: 232px;
+    }
+    #menubarMenuAnimation {
+      width: 264px;
+    }
     #menubarOpenRecent {
       width: auto;
       initial-width: none;
@@ -35,14 +47,14 @@
     <menu-item id="menubarItemExit" text="Exit" shortcutText="Ctrl+Q" />
   </menu>
 
-  <menu text="Edit" width="240px;">
+  <menu text="Edit" id="menubarMenuEdit">
     <menu-item id="menubarItemUndo" text="Undo" shortcutText="Ctrl+Z" disabled="true" />
     <menu-item id="menubarItemRedo" text="Redo" shortcutText="Ctrl+Y" disabled="true" />
     <menu-separator />
     <menu-item id="menubarItemDelete" text="Delete" shortcutText="Delete" />
   </menu>
 
-  <menu text="View" width="208px;">
+  <menu text="View" id="menubarMenuView">
     <menu-item id="menubarItemResetCameraScroll" text="Reset Camera Scroll" shortcutText="Ctrl+R" />
     <menu-item id="menubarItemResetCameraZoom" text="Reset Camera Zoom" shortcutText="Ctrl+G" />
     <menu-separator />
@@ -54,7 +66,7 @@
     <menu-checkbox width="100%" id="menubarItem3DPanel" text="3D Panel" tooltip="Edit the 3D depth and rotation of props, and the stage's 3D models." />
   </menu>
 
-  <menu text="Tools" width="232px;">
+  <menu text="Tools" id="menubarMenuTools">
     <menu-checkbox width="100%" id="menubarItemSnapToGrid" text="Snap to Grid" shortcutText="'" tooltip="Dragged props and characters snap to the grid. Hold Alt to move freely." />
     <menu-checkbox width="100%" id="menubarItemShowGrid" text="Show Grid" shortcutText="Ctrl+'" />
     <menu id="menubarMenuGridSize" text="Grid Size" />
@@ -76,6 +88,31 @@
       <menu-item id="menubarItemSendToBack" text="Send to Back" shortcutText="Ctrl+Shift+[" />
     </menu>
     <menu-item id="menubarItemDuplicateProp" text="Duplicate Prop" shortcutText="Ctrl+D" />
+  </menu>
+
+  <menu text="Animation" id="menubarMenuAnimation">
+    <menu-item id="menubarItemAnimPlay" text="Play or Pause" shortcutText="K" />
+    <menu-item id="menubarItemAnimPrevious" text="Previous Frame" shortcutText="," />
+    <menu-item id="menubarItemAnimNext" text="Next Frame" shortcutText="." />
+    <menu-separator />
+    <menu-item id="menubarItemAnimCopy" text="Copy Offset" shortcutText="Ctrl+C" />
+    <menu-item id="menubarItemAnimPaste" text="Paste Offset" shortcutText="Ctrl+V" />
+    <menu-item id="menubarItemAnimPasteAll" text="Paste Offset Everywhere" tooltip="Give every animation of the character the offset that was copied." />
+    <menu-item id="menubarItemAnimMiss" text="Same Offset for the Miss" tooltip="Give this offset to the miss of the animation." />
+    <menu-item id="menubarItemAnimExport" text="Export Offsets..." tooltip="Save the offsets of every animation as a text file." />
+    <menu-separator />
+    <menu-item id="menubarItemAnimDuplicate" text="Duplicate Animation" />
+    <menu-item id="menubarItemAnimRename" text="Rename Animation..." />
+    <menu-item id="menubarItemAnimUp" text="Move Up in the List" />
+    <menu-item id="menubarItemAnimDown" text="Move Down in the List" />
+    <menu-separator />
+    <menu-item id="menubarItemAnimOnionFrame" text="Use Frame as Onion Skin" tooltip="Keep the onion skin on the frame that is shown now." />
+    <menu-checkbox width="100%" id="menubarItemAnimOnionFront" text="Onion Skin in Front" />
+    <menu-separator />
+    <menu-item id="menubarItemAnimCut" text="Cut an Image into Frames..." tooltip="Find the frames of an image that has no XML." />
+    <menu-item id="menubarItemAnimSaveXml" text="Save the XML of the Image..." />
+    <menu-separator />
+    <menu-checkbox width="100%" id="menubarItemAnimDock" text="Frames Below" tooltip="Show the frames of the animation below the character." />
   </menu>
 
   <menu text="Help">

@@ -1,8 +1,8 @@
 {
   "version": "1.0.0",
-  "text": "Stage Editor",
-  "icon": "stage-editor",
-  "description": "Build stages with a grid, alignment and 3D tools.",
+  "text": "Asset Editor",
+  "icon": "animation-editor",
+  "description": "Create and edit characters, animations and stages.",
   "action": "none",
   "panel": "mainmenu",
   "order": 2
